@@ -1,0 +1,613 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="88" passed="88" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-02T11:04:36 IST" name="Polymer Shop Automation Suite" finished-at="2026-06-02T11:08:40 IST" duration-ms="243665">
+    <groups>
+    </groups>
+    <test started-at="2026-06-02T11:04:36 IST" name="Functional Testing" finished-at="2026-06-02T11:08:40 IST" duration-ms="243665">
+      <class name="testcases.ProductDetailsTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.ProductDetailsTest@7530ad9c]" started-at="2026-06-02T11:06:16 IST" name="setup" finished-at="2026-06-02T11:06:22 IST" duration-ms="5668" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyDescriptionDisplayed()[pri:0, instance:testcases.ProductDetailsTest@7530ad9c]" started-at="2026-06-02T11:06:22 IST" name="verifyDescriptionDisplayed" finished-at="2026-06-02T11:06:25 IST" duration-ms="3062" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDescriptionDisplayed -->
+        <test-method signature="verifyDropdownVisibility()[pri:0, instance:testcases.ProductDetailsTest@7530ad9c]" started-at="2026-06-02T11:06:25 IST" name="verifyDropdownVisibility" finished-at="2026-06-02T11:06:28 IST" duration-ms="2973" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDropdownVisibility -->
+        <test-method signature="verifyProductImage()[pri:0, instance:testcases.ProductDetailsTest@7530ad9c]" started-at="2026-06-02T11:06:28 IST" name="verifyProductImage" finished-at="2026-06-02T11:06:31 IST" duration-ms="2891" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductImage -->
+        <test-method signature="verifyProductPrice()[pri:0, instance:testcases.ProductDetailsTest@7530ad9c]" started-at="2026-06-02T11:06:31 IST" name="verifyProductPrice" finished-at="2026-06-02T11:06:34 IST" duration-ms="2827" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductPrice -->
+        <test-method signature="verifyProductTitle()[pri:0, instance:testcases.ProductDetailsTest@7530ad9c]" started-at="2026-06-02T11:06:34 IST" name="verifyProductTitle" finished-at="2026-06-02T11:06:36 IST" duration-ms="2718" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductTitle -->
+        <test-method signature="verifyQuantityDropdown()[pri:0, instance:testcases.ProductDetailsTest@7530ad9c]" started-at="2026-06-02T11:06:36 IST" name="verifyQuantityDropdown" finished-at="2026-06-02T11:06:41 IST" duration-ms="4691" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyQuantityDropdown -->
+        <test-method signature="verifySizeDropdown()[pri:0, instance:testcases.ProductDetailsTest@7530ad9c]" started-at="2026-06-02T11:06:41 IST" name="verifySizeDropdown" finished-at="2026-06-02T11:06:46 IST" duration-ms="4581" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySizeDropdown -->
+        <test-method signature="verifyCartNotificationCount()[pri:1, instance:testcases.ProductDetailsTest@7530ad9c]" started-at="2026-06-02T11:06:46 IST" name="verifyCartNotificationCount" finished-at="2026-06-02T11:06:49 IST" duration-ms="3564" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCartNotificationCount -->
+        <test-method signature="verifyAddToCart()[pri:2, instance:testcases.ProductDetailsTest@7530ad9c]" started-at="2026-06-02T11:06:49 IST" name="verifyAddToCart" finished-at="2026-06-02T11:06:53 IST" duration-ms="3906" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAddToCart -->
+        <test-method signature="verifyViewCartButton()[pri:3, instance:testcases.ProductDetailsTest@7530ad9c]" started-at="2026-06-02T11:06:53 IST" name="verifyViewCartButton" finished-at="2026-06-02T11:06:57 IST" duration-ms="4125" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyViewCartButton -->
+        <test-method signature="verifyCheckoutButton()[pri:4, instance:testcases.ProductDetailsTest@7530ad9c]" started-at="2026-06-02T11:06:57 IST" name="verifyCheckoutButton" finished-at="2026-06-02T11:07:02 IST" duration-ms="4240" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCheckoutButton -->
+        <test-method is-config="true" signature="shutDown()[pri:0, instance:testcases.ProductDetailsTest@7530ad9c]" started-at="2026-06-02T11:07:02 IST" name="shutDown" finished-at="2026-06-02T11:07:02 IST" duration-ms="326" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shutDown -->
+      </class> <!-- testcases.ProductDetailsTest -->
+      <class name="testcases.CheckOutTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:07:33 IST" name="setup" finished-at="2026-06-02T11:07:37 IST" duration-ms="3916" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setupCheckoutPage()[pri:0, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:07:37 IST" name="setupCheckoutPage" finished-at="2026-06-02T11:07:42 IST" duration-ms="4901" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupCheckoutPage -->
+        <test-method signature="verifyCheckoutPageLoaded()[pri:1, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:07:42 IST" name="verifyCheckoutPageLoaded" finished-at="2026-06-02T11:07:42 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCheckoutPageLoaded -->
+        <test-method signature="verifyplaceHolder()[pri:2, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:07:42 IST" name="verifyplaceHolder" finished-at="2026-06-02T11:07:42 IST" duration-ms="204" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyplaceHolder -->
+        <test-method signature="verifyMandatoryFieldValidation()[pri:3, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:07:42 IST" name="verifyMandatoryFieldValidation" finished-at="2026-06-02T11:07:43 IST" duration-ms="1217" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMandatoryFieldValidation -->
+        <test-method signature="verifyEmailfield()[pri:4, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:07:43 IST" name="verifyEmailfield" finished-at="2026-06-02T11:07:44 IST" duration-ms="513" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEmailfield -->
+        <test-method signature="verifyInvalidEmail()[pri:5, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:07:44 IST" name="verifyInvalidEmail" finished-at="2026-06-02T11:07:44 IST" duration-ms="569" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidEmail -->
+        <test-method signature="verifyPhoneNumberfield()[pri:6, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:07:44 IST" name="verifyPhoneNumberfield" finished-at="2026-06-02T11:07:45 IST" duration-ms="380" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPhoneNumberfield -->
+        <test-method signature="verifyAddressField()[pri:7, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:07:45 IST" name="verifyAddressField" finished-at="2026-06-02T11:07:45 IST" duration-ms="419" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAddressField -->
+        <test-method signature="verifyInvalidPhoneNumber()[pri:7, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:07:45 IST" name="verifyInvalidPhoneNumber" finished-at="2026-06-02T11:07:46 IST" duration-ms="880" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidPhoneNumber -->
+        <test-method signature="verifyInvalidAddress()[pri:8, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:07:46 IST" name="verifyInvalidAddress" finished-at="2026-06-02T11:07:47 IST" duration-ms="550" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidAddress -->
+        <test-method signature="verifyCityNameField()[pri:9, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:07:47 IST" name="verifyCityNameField" finished-at="2026-06-02T11:07:47 IST" duration-ms="405" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCityNameField -->
+        <test-method signature="verifyStateNameField()[pri:10, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:07:47 IST" name="verifyStateNameField" finished-at="2026-06-02T11:07:48 IST" duration-ms="533" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyStateNameField -->
+        <test-method signature="verifyPostalCodefield()[pri:11, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:07:48 IST" name="verifyPostalCodefield" finished-at="2026-06-02T11:07:48 IST" duration-ms="442" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPostalCodefield -->
+        <test-method signature="verifyCountryDropdown()[pri:12, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:07:48 IST" name="verifyCountryDropdown" finished-at="2026-06-02T11:07:49 IST" duration-ms="1264" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCountryDropdown -->
+        <test-method signature="verifyBillingAddressCheckbox()[pri:13, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:07:49 IST" name="verifyBillingAddressCheckbox" finished-at="2026-06-02T11:07:50 IST" duration-ms="443" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBillingAddressCheckbox -->
+        <test-method signature="verifyDiffBillingAddress()[pri:14, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:07:50 IST" name="verifyDiffBillingAddress" finished-at="2026-06-02T11:07:51 IST" duration-ms="798" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyDiffBillingAddress -->
+        <test-method signature="verifyCardHolderName()[pri:15, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:07:51 IST" name="verifyCardHolderName" finished-at="2026-06-02T11:07:51 IST" duration-ms="396" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCardHolderName -->
+        <test-method signature="verifyCardNumber()[pri:16, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:07:51 IST" name="verifyCardNumber" finished-at="2026-06-02T11:07:51 IST" duration-ms="422" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCardNumber -->
+        <test-method signature="verifyInvalidCardNumber()[pri:17, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:07:51 IST" name="verifyInvalidCardNumber" finished-at="2026-06-02T11:07:52 IST" duration-ms="534" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidCardNumber -->
+        <test-method signature="verifyExpiryMonthdropDown()[pri:18, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:07:52 IST" name="verifyExpiryMonthdropDown" finished-at="2026-06-02T11:07:57 IST" duration-ms="4821" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyExpiryMonthdropDown -->
+        <test-method signature="verifyExpirYyears()[pri:19, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:07:57 IST" name="verifyExpirYyears" finished-at="2026-06-02T11:08:00 IST" duration-ms="3072" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyExpirYyears -->
+        <test-method signature="verifyCvvField()[pri:20, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:08:00 IST" name="verifyCvvField" finished-at="2026-06-02T11:08:00 IST" duration-ms="373" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCvvField -->
+        <test-method signature="verifyOrderSummaryDetails()[pri:21, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:08:00 IST" name="verifyOrderSummaryDetails" finished-at="2026-06-02T11:08:01 IST" duration-ms="359" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyOrderSummaryDetails -->
+        <test-method signature="verifyCartAndCheckoutTotal()[pri:22, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:08:01 IST" name="verifyCartAndCheckoutTotal" finished-at="2026-06-02T11:08:01 IST" duration-ms="74" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCartAndCheckoutTotal -->
+        <test-method signature="verifySuccessfulOrderPlacement()[pri:23, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:08:01 IST" name="verifySuccessfulOrderPlacement" finished-at="2026-06-02T11:08:06 IST" duration-ms="4869" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySuccessfulOrderPlacement -->
+        <test-method signature="verifyFinishButtonNavigation()[pri:0, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:08:06 IST" name="verifyFinishButtonNavigation" finished-at="2026-06-02T11:08:06 IST" depends-on-methods="testcases.CheckOutTest.verifySuccessfulOrderPlacement" duration-ms="110" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFinishButtonNavigation -->
+        <test-method is-config="true" signature="shutDown()[pri:0, instance:testcases.CheckOutTest@10aa41f2]" started-at="2026-06-02T11:08:06 IST" name="shutDown" finished-at="2026-06-02T11:08:06 IST" duration-ms="401" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shutDown -->
+      </class> <!-- testcases.CheckOutTest -->
+      <class name="testcases.HomePageTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.HomePageTest@13b6aecc]" started-at="2026-06-02T11:04:36 IST" name="setup" finished-at="2026-06-02T11:04:57 IST" duration-ms="21219" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="openHomePage()[pri:0, instance:testcases.HomePageTest@13b6aecc]" started-at="2026-06-02T11:04:57 IST" name="openHomePage" finished-at="2026-06-02T11:04:57 IST" duration-ms="37" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openHomePage -->
+        <test-method signature="verifyCartIconVisibility()[pri:0, instance:testcases.HomePageTest@13b6aecc]" started-at="2026-06-02T11:04:57 IST" name="verifyCartIconVisibility" finished-at="2026-06-02T11:04:58 IST" duration-ms="309" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCartIconVisibility -->
+        <test-method signature="verifyCategoryImageDispplayed()[pri:0, instance:testcases.HomePageTest@13b6aecc]" started-at="2026-06-02T11:04:58 IST" name="verifyCategoryImageDispplayed" finished-at="2026-06-02T11:05:06 IST" duration-ms="8685" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCategoryImageDispplayed -->
+        <test-method signature="verifyLadiesOuterwearNavigation()[pri:0, instance:testcases.HomePageTest@13b6aecc]" started-at="2026-06-02T11:05:06 IST" name="verifyLadiesOuterwearNavigation" finished-at="2026-06-02T11:05:07 IST" duration-ms="747" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLadiesOuterwearNavigation -->
+        <test-method signature="verifyLadiesOuterwearShopNowButton()[pri:0, instance:testcases.HomePageTest@13b6aecc]" started-at="2026-06-02T11:05:07 IST" name="verifyLadiesOuterwearShopNowButton" finished-at="2026-06-02T11:05:08 IST" duration-ms="569" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLadiesOuterwearShopNowButton -->
+        <test-method signature="verifyMensOuterwearNavigation()[pri:0, instance:testcases.HomePageTest@13b6aecc]" started-at="2026-06-02T11:05:08 IST" name="verifyMensOuterwearNavigation" finished-at="2026-06-02T11:05:08 IST" duration-ms="500" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMensOuterwearNavigation -->
+        <test-method signature="verifyMensOuterwearShopNowButton()[pri:0, instance:testcases.HomePageTest@13b6aecc]" started-at="2026-06-02T11:05:08 IST" name="verifyMensOuterwearShopNowButton" finished-at="2026-06-02T11:05:09 IST" duration-ms="574" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMensOuterwearShopNowButton -->
+        <test-method signature="verifyMensTshirtNavigation()[pri:0, instance:testcases.HomePageTest@13b6aecc]" started-at="2026-06-02T11:05:09 IST" name="verifyMensTshirtNavigation" finished-at="2026-06-02T11:05:09 IST" duration-ms="551" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMensTshirtNavigation -->
+        <test-method signature="verifyMensTshirtsShopNowButton()[pri:0, instance:testcases.HomePageTest@13b6aecc]" started-at="2026-06-02T11:05:09 IST" name="verifyMensTshirtsShopNowButton" finished-at="2026-06-02T11:05:10 IST" duration-ms="694" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyMensTshirtsShopNowButton -->
+        <test-method signature="verifyNavigationMenuDisplay()[pri:0, instance:testcases.HomePageTest@13b6aecc]" started-at="2026-06-02T11:05:10 IST" name="verifyNavigationMenuDisplay" finished-at="2026-06-02T11:05:11 IST" duration-ms="641" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNavigationMenuDisplay -->
+        <test-method signature="verifyladiesTshirtNavigation()[pri:0, instance:testcases.HomePageTest@13b6aecc]" started-at="2026-06-02T11:05:11 IST" name="verifyladiesTshirtNavigation" finished-at="2026-06-02T11:05:11 IST" duration-ms="423" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyladiesTshirtNavigation -->
+        <test-method signature="verifyladiesTshirtsShopNowButton()[pri:0, instance:testcases.HomePageTest@13b6aecc]" started-at="2026-06-02T11:05:11 IST" name="verifyladiesTshirtsShopNowButton" finished-at="2026-06-02T11:05:12 IST" duration-ms="651" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyladiesTshirtsShopNowButton -->
+        <test-method signature="verifyCartIconClickable()[pri:99, instance:testcases.HomePageTest@13b6aecc]" started-at="2026-06-02T11:05:12 IST" name="verifyCartIconClickable" finished-at="2026-06-02T11:05:12 IST" duration-ms="216" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCartIconClickable -->
+        <test-method is-config="true" signature="shutDown()[pri:0, instance:testcases.HomePageTest@13b6aecc]" started-at="2026-06-02T11:05:12 IST" name="shutDown" finished-at="2026-06-02T11:05:13 IST" duration-ms="578" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shutDown -->
+      </class> <!-- testcases.HomePageTest -->
+      <class name="testcases.CartPageTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.CartPageTest@e4487af]" started-at="2026-06-02T11:07:02 IST" name="setup" finished-at="2026-06-02T11:07:06 IST" duration-ms="3857" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setupCartPage()[pri:0, instance:testcases.CartPageTest@e4487af]" started-at="2026-06-02T11:07:06 IST" name="setupCartPage" finished-at="2026-06-02T11:07:11 IST" duration-ms="5223" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupCartPage -->
+        <test-method signature="verifyCartpage()[pri:0, instance:testcases.CartPageTest@e4487af]" started-at="2026-06-02T11:07:11 IST" name="verifyCartpage" finished-at="2026-06-02T11:07:11 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCartpage -->
+        <test-method signature="verifyImageDisplayed()[pri:0, instance:testcases.CartPageTest@e4487af]" started-at="2026-06-02T11:07:11 IST" name="verifyImageDisplayed" finished-at="2026-06-02T11:07:11 IST" duration-ms="132" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyImageDisplayed -->
+        <test-method signature="verifyProductName()[pri:0, instance:testcases.CartPageTest@e4487af]" started-at="2026-06-02T11:07:11 IST" name="verifyProductName" finished-at="2026-06-02T11:07:11 IST" duration-ms="93" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductName -->
+        <test-method signature="verifyQuantitySelection()[pri:0, instance:testcases.CartPageTest@e4487af]" started-at="2026-06-02T11:07:11 IST" name="verifyQuantitySelection" finished-at="2026-06-02T11:07:12 IST" duration-ms="400" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyQuantitySelection -->
+        <test-method signature="verifySizeDisplayed()[pri:0, instance:testcases.CartPageTest@e4487af]" started-at="2026-06-02T11:07:12 IST" name="verifySizeDisplayed" finished-at="2026-06-02T11:07:12 IST" duration-ms="85" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySizeDisplayed -->
+        <test-method signature="verifyTotalUpdated()[pri:0, instance:testcases.CartPageTest@e4487af]" started-at="2026-06-02T11:07:12 IST" name="verifyTotalUpdated" finished-at="2026-06-02T11:07:12 IST" duration-ms="257" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyTotalUpdated -->
+        <test-method signature="verifypriceDisplayed()[pri:0, instance:testcases.CartPageTest@e4487af]" started-at="2026-06-02T11:07:12 IST" name="verifypriceDisplayed" finished-at="2026-06-02T11:07:12 IST" duration-ms="92" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifypriceDisplayed -->
+        <test-method signature="verifyquantityDropDown()[pri:0, instance:testcases.CartPageTest@e4487af]" started-at="2026-06-02T11:07:12 IST" name="verifyquantityDropDown" finished-at="2026-06-02T11:07:12 IST" duration-ms="77" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyquantityDropDown -->
+        <test-method signature="verifyCheckoutButton()[pri:98, instance:testcases.CartPageTest@e4487af]" started-at="2026-06-02T11:07:12 IST" name="verifyCheckoutButton" finished-at="2026-06-02T11:07:12 IST" duration-ms="269" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCheckoutButton -->
+        <test-method signature="verifyProductRemoval()[pri:99, instance:testcases.CartPageTest@e4487af]" started-at="2026-06-02T11:07:12 IST" name="verifyProductRemoval" finished-at="2026-06-02T11:07:33 IST" duration-ms="20365" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductRemoval -->
+        <test-method is-config="true" signature="shutDown()[pri:0, instance:testcases.CartPageTest@e4487af]" started-at="2026-06-02T11:07:33 IST" name="shutDown" finished-at="2026-06-02T11:07:33 IST" duration-ms="313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shutDown -->
+      </class> <!-- testcases.CartPageTest -->
+      <class name="testcases.ProductTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.ProductTest@4e50c791]" started-at="2026-06-02T11:05:13 IST" name="setup" finished-at="2026-06-02T11:05:16 IST" duration-ms="3226" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="getCategoryHeading(java.lang.String)[pri:0, instance:testcases.ProductTest@4e50c791]" started-at="2026-06-02T11:05:16 IST" name="getCategoryHeading" data-provider="categories" finished-at="2026-06-02T11:05:19 IST" duration-ms="2908" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Men's Outerwear]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getCategoryHeading -->
+        <test-method signature="getCategoryHeading(java.lang.String)[pri:0, instance:testcases.ProductTest@4e50c791]" started-at="2026-06-02T11:05:19 IST" name="getCategoryHeading" data-provider="categories" finished-at="2026-06-02T11:05:21 IST" duration-ms="2332" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Ladies Outerwear]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getCategoryHeading -->
+        <test-method signature="getCategoryHeading(java.lang.String)[pri:0, instance:testcases.ProductTest@4e50c791]" started-at="2026-06-02T11:05:21 IST" name="getCategoryHeading" data-provider="categories" finished-at="2026-06-02T11:05:23 IST" duration-ms="2325" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Men's T-Shirts]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getCategoryHeading -->
+        <test-method signature="getCategoryHeading(java.lang.String)[pri:0, instance:testcases.ProductTest@4e50c791]" started-at="2026-06-02T11:05:23 IST" name="getCategoryHeading" data-provider="categories" finished-at="2026-06-02T11:05:26 IST" duration-ms="2330" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Ladies T-Shirts]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getCategoryHeading -->
+        <test-method signature="getItemCount(java.lang.String)[pri:0, instance:testcases.ProductTest@4e50c791]" started-at="2026-06-02T11:05:26 IST" name="getItemCount" data-provider="categories" finished-at="2026-06-02T11:05:28 IST" duration-ms="2419" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Men's Outerwear]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getItemCount -->
+        <test-method signature="getItemCount(java.lang.String)[pri:0, instance:testcases.ProductTest@4e50c791]" started-at="2026-06-02T11:05:28 IST" name="getItemCount" data-provider="categories" finished-at="2026-06-02T11:05:31 IST" duration-ms="2319" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Ladies Outerwear]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getItemCount -->
+        <test-method signature="getItemCount(java.lang.String)[pri:0, instance:testcases.ProductTest@4e50c791]" started-at="2026-06-02T11:05:31 IST" name="getItemCount" data-provider="categories" finished-at="2026-06-02T11:05:33 IST" duration-ms="2400" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Men's T-Shirts]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getItemCount -->
+        <test-method signature="getItemCount(java.lang.String)[pri:0, instance:testcases.ProductTest@4e50c791]" started-at="2026-06-02T11:05:33 IST" name="getItemCount" data-provider="categories" finished-at="2026-06-02T11:05:35 IST" duration-ms="2421" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Ladies T-Shirts]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getItemCount -->
+        <test-method signature="verifyCategoryImageDisplayed(java.lang.String)[pri:0, instance:testcases.ProductTest@4e50c791]" started-at="2026-06-02T11:05:35 IST" name="verifyCategoryImageDisplayed" data-provider="categories" finished-at="2026-06-02T11:05:38 IST" duration-ms="2382" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Men's Outerwear]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCategoryImageDisplayed -->
+        <test-method signature="verifyCategoryImageDisplayed(java.lang.String)[pri:0, instance:testcases.ProductTest@4e50c791]" started-at="2026-06-02T11:05:38 IST" name="verifyCategoryImageDisplayed" data-provider="categories" finished-at="2026-06-02T11:05:40 IST" duration-ms="2383" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Ladies Outerwear]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCategoryImageDisplayed -->
+        <test-method signature="verifyCategoryImageDisplayed(java.lang.String)[pri:0, instance:testcases.ProductTest@4e50c791]" started-at="2026-06-02T11:05:40 IST" name="verifyCategoryImageDisplayed" data-provider="categories" finished-at="2026-06-02T11:05:43 IST" duration-ms="2366" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Men's T-Shirts]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCategoryImageDisplayed -->
+        <test-method signature="verifyCategoryImageDisplayed(java.lang.String)[pri:0, instance:testcases.ProductTest@4e50c791]" started-at="2026-06-02T11:05:43 IST" name="verifyCategoryImageDisplayed" data-provider="categories" finished-at="2026-06-02T11:05:45 IST" duration-ms="2353" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Ladies T-Shirts]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCategoryImageDisplayed -->
+        <test-method signature="verifyFirstProductClick(java.lang.String)[pri:0, instance:testcases.ProductTest@4e50c791]" started-at="2026-06-02T11:05:45 IST" name="verifyFirstProductClick" data-provider="categories" finished-at="2026-06-02T11:05:48 IST" duration-ms="2683" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Men's Outerwear]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFirstProductClick -->
+        <test-method signature="verifyFirstProductClick(java.lang.String)[pri:0, instance:testcases.ProductTest@4e50c791]" started-at="2026-06-02T11:05:48 IST" name="verifyFirstProductClick" data-provider="categories" finished-at="2026-06-02T11:05:50 IST" duration-ms="2490" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Ladies Outerwear]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFirstProductClick -->
+        <test-method signature="verifyFirstProductClick(java.lang.String)[pri:0, instance:testcases.ProductTest@4e50c791]" started-at="2026-06-02T11:05:50 IST" name="verifyFirstProductClick" data-provider="categories" finished-at="2026-06-02T11:05:53 IST" duration-ms="2607" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Men's T-Shirts]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFirstProductClick -->
+        <test-method signature="verifyFirstProductClick(java.lang.String)[pri:0, instance:testcases.ProductTest@4e50c791]" started-at="2026-06-02T11:05:53 IST" name="verifyFirstProductClick" data-provider="categories" finished-at="2026-06-02T11:05:55 IST" duration-ms="2521" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Ladies T-Shirts]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFirstProductClick -->
+        <test-method signature="verifyFirstProductNameandPrice(java.lang.String)[pri:0, instance:testcases.ProductTest@4e50c791]" started-at="2026-06-02T11:05:55 IST" name="verifyFirstProductNameandPrice" data-provider="categories" finished-at="2026-06-02T11:06:00 IST" duration-ms="4478" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Men's Outerwear]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFirstProductNameandPrice -->
+        <test-method signature="verifyFirstProductNameandPrice(java.lang.String)[pri:0, instance:testcases.ProductTest@4e50c791]" started-at="2026-06-02T11:06:00 IST" name="verifyFirstProductNameandPrice" data-provider="categories" finished-at="2026-06-02T11:06:04 IST" duration-ms="4520" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Ladies Outerwear]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFirstProductNameandPrice -->
+        <test-method signature="verifyFirstProductNameandPrice(java.lang.String)[pri:0, instance:testcases.ProductTest@4e50c791]" started-at="2026-06-02T11:06:04 IST" name="verifyFirstProductNameandPrice" data-provider="categories" finished-at="2026-06-02T11:06:09 IST" duration-ms="4565" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Men's T-Shirts]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFirstProductNameandPrice -->
+        <test-method signature="verifyFirstProductNameandPrice(java.lang.String)[pri:0, instance:testcases.ProductTest@4e50c791]" started-at="2026-06-02T11:06:09 IST" name="verifyFirstProductNameandPrice" data-provider="categories" finished-at="2026-06-02T11:06:13 IST" duration-ms="4572" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Ladies T-Shirts]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFirstProductNameandPrice -->
+        <test-method signature="verifyProductListPage()[pri:0, instance:testcases.ProductTest@4e50c791]" started-at="2026-06-02T11:06:13 IST" name="verifyProductListPage" finished-at="2026-06-02T11:06:14 IST" duration-ms="221" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductListPage -->
+        <test-method signature="verifyProductsDisplayed(java.lang.String)[pri:0, instance:testcases.ProductTest@4e50c791]" started-at="2026-06-02T11:06:14 IST" name="verifyProductsDisplayed" data-provider="categories" finished-at="2026-06-02T11:06:14 IST" duration-ms="643" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Men's Outerwear]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductsDisplayed -->
+        <test-method signature="verifyProductsDisplayed(java.lang.String)[pri:0, instance:testcases.ProductTest@4e50c791]" started-at="2026-06-02T11:06:14 IST" name="verifyProductsDisplayed" data-provider="categories" finished-at="2026-06-02T11:06:15 IST" duration-ms="392" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Ladies Outerwear]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductsDisplayed -->
+        <test-method signature="verifyProductsDisplayed(java.lang.String)[pri:0, instance:testcases.ProductTest@4e50c791]" started-at="2026-06-02T11:06:15 IST" name="verifyProductsDisplayed" data-provider="categories" finished-at="2026-06-02T11:06:15 IST" duration-ms="506" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Men's T-Shirts]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductsDisplayed -->
+        <test-method signature="verifyProductsDisplayed(java.lang.String)[pri:0, instance:testcases.ProductTest@4e50c791]" started-at="2026-06-02T11:06:15 IST" name="verifyProductsDisplayed" data-provider="categories" finished-at="2026-06-02T11:06:16 IST" duration-ms="575" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Ladies T-Shirts]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyProductsDisplayed -->
+        <test-method is-config="true" signature="shutDown()[pri:0, instance:testcases.ProductTest@4e50c791]" started-at="2026-06-02T11:06:16 IST" name="shutDown" finished-at="2026-06-02T11:06:16 IST" duration-ms="569" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shutDown -->
+      </class> <!-- testcases.ProductTest -->
+      <class name="testcases.EndToEndTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.EndToEndTest@37271612]" started-at="2026-06-02T11:08:26 IST" name="setup" finished-at="2026-06-02T11:08:30 IST" duration-ms="3702" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="objectCreation()[pri:0, instance:testcases.EndToEndTest@37271612]" started-at="2026-06-02T11:08:30 IST" name="objectCreation" finished-at="2026-06-02T11:08:30 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- objectCreation -->
+        <test-method signature="verifyEndToEndFlow()[pri:0, instance:testcases.EndToEndTest@37271612]" started-at="2026-06-02T11:08:30 IST" name="verifyEndToEndFlow" finished-at="2026-06-02T11:08:39 IST" duration-ms="9669" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEndToEndFlow -->
+        <test-method is-config="true" signature="shutDown()[pri:0, instance:testcases.EndToEndTest@37271612]" started-at="2026-06-02T11:08:39 IST" name="shutDown" finished-at="2026-06-02T11:08:40 IST" duration-ms="343" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shutDown -->
+      </class> <!-- testcases.EndToEndTest -->
+      <class name="testcases.HeaderTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.HeaderTest@3af9c5b7]" started-at="2026-06-02T11:08:06 IST" name="setup" finished-at="2026-06-02T11:08:11 IST" duration-ms="4567" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyNavigationMenusWorking()[pri:0, instance:testcases.HeaderTest@3af9c5b7]" started-at="2026-06-02T11:08:11 IST" name="verifyNavigationMenusWorking" finished-at="2026-06-02T11:08:19 IST" duration-ms="8399" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNavigationMenusWorking -->
+        <test-method signature="verifyShopButtonNavigation()[pri:0, instance:testcases.HeaderTest@3af9c5b7]" started-at="2026-06-02T11:08:19 IST" name="verifyShopButtonNavigation" finished-at="2026-06-02T11:08:22 IST" duration-ms="2566" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyShopButtonNavigation -->
+        <test-method signature="verifyCartNavigation()[pri:99, instance:testcases.HeaderTest@3af9c5b7]" started-at="2026-06-02T11:08:22 IST" name="verifyCartNavigation" finished-at="2026-06-02T11:08:25 IST" duration-ms="3769" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCartNavigation -->
+        <test-method is-config="true" signature="shutDown()[pri:0, instance:testcases.HeaderTest@3af9c5b7]" started-at="2026-06-02T11:08:25 IST" name="shutDown" finished-at="2026-06-02T11:08:26 IST" duration-ms="609" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- shutDown -->
+      </class> <!-- testcases.HeaderTest -->
+    </test> <!-- Functional Testing -->
+  </suite> <!-- Polymer Shop Automation Suite -->
+</testng-results>

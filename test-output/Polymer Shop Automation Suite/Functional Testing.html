@@ -1,0 +1,520 @@
+<html>
+<head>
+<title>TestNG:  Functional Testing</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Functional Testing</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>88/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Tue Jun 02 11:04:36 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>243 seconds (243665 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testcases.HomePageTest.verifyladiesTshirtsShopNowButton()'><b>verifyladiesTshirtsShopNowButton</b><br>Test class: testcases.HomePageTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.HomePageTest@13b6aecc</td></tr>
+<tr>
+<td title='testcases.CheckOutTest.verifyCheckoutPageLoaded()'><b>verifyCheckoutPageLoaded</b><br>Test class: testcases.CheckOutTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CheckOutTest@10aa41f2</td></tr>
+<tr>
+<td title='testcases.CheckOutTest.verifyInvalidCardNumber()'><b>verifyInvalidCardNumber</b><br>Test class: testcases.CheckOutTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CheckOutTest@10aa41f2</td></tr>
+<tr>
+<td title='testcases.ProductTest.verifyCategoryImageDisplayed()'><b>verifyCategoryImageDisplayed</b><br>Test class: testcases.ProductTest<br>Parameters: Men's Outerwear</td>
+<td></td>
+<td>2</td>
+<td>testcases.ProductTest@4e50c791</td></tr>
+<tr>
+<td title='testcases.ProductTest.verifyProductsDisplayed()'><b>verifyProductsDisplayed</b><br>Test class: testcases.ProductTest<br>Parameters: Ladies T-Shirts</td>
+<td></td>
+<td>0</td>
+<td>testcases.ProductTest@4e50c791</td></tr>
+<tr>
+<td title='testcases.CartPageTest.verifyProductName()'><b>verifyProductName</b><br>Test class: testcases.CartPageTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CartPageTest@e4487af</td></tr>
+<tr>
+<td title='testcases.ProductDetailsTest.verifySizeDropdown()'><b>verifySizeDropdown</b><br>Test class: testcases.ProductDetailsTest</td>
+<td></td>
+<td>4</td>
+<td>testcases.ProductDetailsTest@7530ad9c</td></tr>
+<tr>
+<td title='testcases.ProductTest.getItemCount()'><b>getItemCount</b><br>Test class: testcases.ProductTest<br>Parameters: Ladies Outerwear</td>
+<td></td>
+<td>2</td>
+<td>testcases.ProductTest@4e50c791</td></tr>
+<tr>
+<td title='testcases.ProductTest.verifyFirstProductNameandPrice()'><b>verifyFirstProductNameandPrice</b><br>Test class: testcases.ProductTest<br>Parameters: Men's T-Shirts</td>
+<td></td>
+<td>4</td>
+<td>testcases.ProductTest@4e50c791</td></tr>
+<tr>
+<td title='testcases.ProductTest.verifyProductsDisplayed()'><b>verifyProductsDisplayed</b><br>Test class: testcases.ProductTest<br>Parameters: Men's Outerwear</td>
+<td></td>
+<td>0</td>
+<td>testcases.ProductTest@4e50c791</td></tr>
+<tr>
+<td title='testcases.ProductTest.verifyFirstProductNameandPrice()'><b>verifyFirstProductNameandPrice</b><br>Test class: testcases.ProductTest<br>Parameters: Ladies Outerwear</td>
+<td></td>
+<td>4</td>
+<td>testcases.ProductTest@4e50c791</td></tr>
+<tr>
+<td title='testcases.CheckOutTest.verifyAddressField()'><b>verifyAddressField</b><br>Test class: testcases.CheckOutTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CheckOutTest@10aa41f2</td></tr>
+<tr>
+<td title='testcases.CheckOutTest.verifyplaceHolder()'><b>verifyplaceHolder</b><br>Test class: testcases.CheckOutTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CheckOutTest@10aa41f2</td></tr>
+<tr>
+<td title='testcases.HomePageTest.verifyLadiesOuterwearNavigation()'><b>verifyLadiesOuterwearNavigation</b><br>Test class: testcases.HomePageTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.HomePageTest@13b6aecc</td></tr>
+<tr>
+<td title='testcases.HeaderTest.verifyNavigationMenusWorking()'><b>verifyNavigationMenusWorking</b><br>Test class: testcases.HeaderTest</td>
+<td></td>
+<td>8</td>
+<td>testcases.HeaderTest@3af9c5b7</td></tr>
+<tr>
+<td title='testcases.HomePageTest.verifyMensTshirtNavigation()'><b>verifyMensTshirtNavigation</b><br>Test class: testcases.HomePageTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.HomePageTest@13b6aecc</td></tr>
+<tr>
+<td title='testcases.CheckOutTest.verifyPostalCodefield()'><b>verifyPostalCodefield</b><br>Test class: testcases.CheckOutTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CheckOutTest@10aa41f2</td></tr>
+<tr>
+<td title='testcases.CheckOutTest.verifyInvalidEmail()'><b>verifyInvalidEmail</b><br>Test class: testcases.CheckOutTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CheckOutTest@10aa41f2</td></tr>
+<tr>
+<td title='testcases.EndToEndTest.verifyEndToEndFlow()'><b>verifyEndToEndFlow</b><br>Test class: testcases.EndToEndTest</td>
+<td></td>
+<td>9</td>
+<td>testcases.EndToEndTest@37271612</td></tr>
+<tr>
+<td title='testcases.ProductTest.verifyFirstProductNameandPrice()'><b>verifyFirstProductNameandPrice</b><br>Test class: testcases.ProductTest<br>Parameters: Ladies T-Shirts</td>
+<td></td>
+<td>4</td>
+<td>testcases.ProductTest@4e50c791</td></tr>
+<tr>
+<td title='testcases.ProductTest.verifyFirstProductNameandPrice()'><b>verifyFirstProductNameandPrice</b><br>Test class: testcases.ProductTest<br>Parameters: Men's Outerwear</td>
+<td></td>
+<td>4</td>
+<td>testcases.ProductTest@4e50c791</td></tr>
+<tr>
+<td title='testcases.CheckOutTest.verifyExpirYyears()'><b>verifyExpirYyears</b><br>Test class: testcases.CheckOutTest</td>
+<td></td>
+<td>3</td>
+<td>testcases.CheckOutTest@10aa41f2</td></tr>
+<tr>
+<td title='testcases.ProductDetailsTest.verifyProductTitle()'><b>verifyProductTitle</b><br>Test class: testcases.ProductDetailsTest</td>
+<td></td>
+<td>2</td>
+<td>testcases.ProductDetailsTest@7530ad9c</td></tr>
+<tr>
+<td title='testcases.CheckOutTest.verifyFinishButtonNavigation()'><b>verifyFinishButtonNavigation</b><br>Test class: testcases.CheckOutTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CheckOutTest@10aa41f2</td></tr>
+<tr>
+<td title='testcases.ProductTest.verifyFirstProductClick()'><b>verifyFirstProductClick</b><br>Test class: testcases.ProductTest<br>Parameters: Men's Outerwear</td>
+<td></td>
+<td>2</td>
+<td>testcases.ProductTest@4e50c791</td></tr>
+<tr>
+<td title='testcases.ProductTest.verifyCategoryImageDisplayed()'><b>verifyCategoryImageDisplayed</b><br>Test class: testcases.ProductTest<br>Parameters: Men's T-Shirts</td>
+<td></td>
+<td>2</td>
+<td>testcases.ProductTest@4e50c791</td></tr>
+<tr>
+<td title='testcases.HomePageTest.verifyCartIconClickable()'><b>verifyCartIconClickable</b><br>Test class: testcases.HomePageTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.HomePageTest@13b6aecc</td></tr>
+<tr>
+<td title='testcases.ProductTest.verifyProductsDisplayed()'><b>verifyProductsDisplayed</b><br>Test class: testcases.ProductTest<br>Parameters: Men's T-Shirts</td>
+<td></td>
+<td>0</td>
+<td>testcases.ProductTest@4e50c791</td></tr>
+<tr>
+<td title='testcases.ProductDetailsTest.verifyCartNotificationCount()'><b>verifyCartNotificationCount</b><br>Test class: testcases.ProductDetailsTest</td>
+<td></td>
+<td>3</td>
+<td>testcases.ProductDetailsTest@7530ad9c</td></tr>
+<tr>
+<td title='testcases.ProductDetailsTest.verifyCheckoutButton()'><b>verifyCheckoutButton</b><br>Test class: testcases.ProductDetailsTest</td>
+<td></td>
+<td>4</td>
+<td>testcases.ProductDetailsTest@7530ad9c</td></tr>
+<tr>
+<td title='testcases.CartPageTest.verifyQuantitySelection()'><b>verifyQuantitySelection</b><br>Test class: testcases.CartPageTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CartPageTest@e4487af</td></tr>
+<tr>
+<td title='testcases.HomePageTest.verifyMensOuterwearNavigation()'><b>verifyMensOuterwearNavigation</b><br>Test class: testcases.HomePageTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.HomePageTest@13b6aecc</td></tr>
+<tr>
+<td title='testcases.ProductTest.verifyFirstProductClick()'><b>verifyFirstProductClick</b><br>Test class: testcases.ProductTest<br>Parameters: Ladies Outerwear</td>
+<td></td>
+<td>2</td>
+<td>testcases.ProductTest@4e50c791</td></tr>
+<tr>
+<td title='testcases.ProductTest.verifyFirstProductClick()'><b>verifyFirstProductClick</b><br>Test class: testcases.ProductTest<br>Parameters: Men's T-Shirts</td>
+<td></td>
+<td>2</td>
+<td>testcases.ProductTest@4e50c791</td></tr>
+<tr>
+<td title='testcases.HomePageTest.verifyMensOuterwearShopNowButton()'><b>verifyMensOuterwearShopNowButton</b><br>Test class: testcases.HomePageTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.HomePageTest@13b6aecc</td></tr>
+<tr>
+<td title='testcases.CheckOutTest.verifyCityNameField()'><b>verifyCityNameField</b><br>Test class: testcases.CheckOutTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CheckOutTest@10aa41f2</td></tr>
+<tr>
+<td title='testcases.ProductDetailsTest.verifyDropdownVisibility()'><b>verifyDropdownVisibility</b><br>Test class: testcases.ProductDetailsTest</td>
+<td></td>
+<td>2</td>
+<td>testcases.ProductDetailsTest@7530ad9c</td></tr>
+<tr>
+<td title='testcases.CheckOutTest.verifyOrderSummaryDetails()'><b>verifyOrderSummaryDetails</b><br>Test class: testcases.CheckOutTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CheckOutTest@10aa41f2</td></tr>
+<tr>
+<td title='testcases.CheckOutTest.verifyMandatoryFieldValidation()'><b>verifyMandatoryFieldValidation</b><br>Test class: testcases.CheckOutTest</td>
+<td></td>
+<td>1</td>
+<td>testcases.CheckOutTest@10aa41f2</td></tr>
+<tr>
+<td title='testcases.CheckOutTest.verifyCartAndCheckoutTotal()'><b>verifyCartAndCheckoutTotal</b><br>Test class: testcases.CheckOutTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CheckOutTest@10aa41f2</td></tr>
+<tr>
+<td title='testcases.HomePageTest.verifyCartIconVisibility()'><b>verifyCartIconVisibility</b><br>Test class: testcases.HomePageTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.HomePageTest@13b6aecc</td></tr>
+<tr>
+<td title='testcases.ProductTest.verifyProductListPage()'><b>verifyProductListPage</b><br>Test class: testcases.ProductTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.ProductTest@4e50c791</td></tr>
+<tr>
+<td title='testcases.ProductTest.verifyFirstProductClick()'><b>verifyFirstProductClick</b><br>Test class: testcases.ProductTest<br>Parameters: Ladies T-Shirts</td>
+<td></td>
+<td>2</td>
+<td>testcases.ProductTest@4e50c791</td></tr>
+<tr>
+<td title='testcases.CartPageTest.verifyImageDisplayed()'><b>verifyImageDisplayed</b><br>Test class: testcases.CartPageTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CartPageTest@e4487af</td></tr>
+<tr>
+<td title='testcases.ProductTest.verifyCategoryImageDisplayed()'><b>verifyCategoryImageDisplayed</b><br>Test class: testcases.ProductTest<br>Parameters: Ladies Outerwear</td>
+<td></td>
+<td>2</td>
+<td>testcases.ProductTest@4e50c791</td></tr>
+<tr>
+<td title='testcases.CartPageTest.verifyCartpage()'><b>verifyCartpage</b><br>Test class: testcases.CartPageTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CartPageTest@e4487af</td></tr>
+<tr>
+<td title='testcases.ProductTest.verifyCategoryImageDisplayed()'><b>verifyCategoryImageDisplayed</b><br>Test class: testcases.ProductTest<br>Parameters: Ladies T-Shirts</td>
+<td></td>
+<td>2</td>
+<td>testcases.ProductTest@4e50c791</td></tr>
+<tr>
+<td title='testcases.CartPageTest.verifySizeDisplayed()'><b>verifySizeDisplayed</b><br>Test class: testcases.CartPageTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CartPageTest@e4487af</td></tr>
+<tr>
+<td title='testcases.ProductTest.getCategoryHeading()'><b>getCategoryHeading</b><br>Test class: testcases.ProductTest<br>Parameters: Ladies Outerwear</td>
+<td></td>
+<td>2</td>
+<td>testcases.ProductTest@4e50c791</td></tr>
+<tr>
+<td title='testcases.CheckOutTest.verifyBillingAddressCheckbox()'><b>verifyBillingAddressCheckbox</b><br>Test class: testcases.CheckOutTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CheckOutTest@10aa41f2</td></tr>
+<tr>
+<td title='testcases.CheckOutTest.verifyCardNumber()'><b>verifyCardNumber</b><br>Test class: testcases.CheckOutTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CheckOutTest@10aa41f2</td></tr>
+<tr>
+<td title='testcases.ProductTest.verifyProductsDisplayed()'><b>verifyProductsDisplayed</b><br>Test class: testcases.ProductTest<br>Parameters: Ladies Outerwear</td>
+<td></td>
+<td>0</td>
+<td>testcases.ProductTest@4e50c791</td></tr>
+<tr>
+<td title='testcases.ProductDetailsTest.verifyQuantityDropdown()'><b>verifyQuantityDropdown</b><br>Test class: testcases.ProductDetailsTest</td>
+<td></td>
+<td>4</td>
+<td>testcases.ProductDetailsTest@7530ad9c</td></tr>
+<tr>
+<td title='testcases.ProductDetailsTest.verifyProductPrice()'><b>verifyProductPrice</b><br>Test class: testcases.ProductDetailsTest</td>
+<td></td>
+<td>2</td>
+<td>testcases.ProductDetailsTest@7530ad9c</td></tr>
+<tr>
+<td title='testcases.CheckOutTest.verifyCvvField()'><b>verifyCvvField</b><br>Test class: testcases.CheckOutTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CheckOutTest@10aa41f2</td></tr>
+<tr>
+<td title='testcases.ProductTest.getItemCount()'><b>getItemCount</b><br>Test class: testcases.ProductTest<br>Parameters: Men's Outerwear</td>
+<td></td>
+<td>2</td>
+<td>testcases.ProductTest@4e50c791</td></tr>
+<tr>
+<td title='testcases.ProductTest.getItemCount()'><b>getItemCount</b><br>Test class: testcases.ProductTest<br>Parameters: Ladies T-Shirts</td>
+<td></td>
+<td>2</td>
+<td>testcases.ProductTest@4e50c791</td></tr>
+<tr>
+<td title='testcases.CartPageTest.verifyTotalUpdated()'><b>verifyTotalUpdated</b><br>Test class: testcases.CartPageTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CartPageTest@e4487af</td></tr>
+<tr>
+<td title='testcases.CheckOutTest.verifyInvalidPhoneNumber()'><b>verifyInvalidPhoneNumber</b><br>Test class: testcases.CheckOutTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CheckOutTest@10aa41f2</td></tr>
+<tr>
+<td title='testcases.ProductTest.getCategoryHeading()'><b>getCategoryHeading</b><br>Test class: testcases.ProductTest<br>Parameters: Ladies T-Shirts</td>
+<td></td>
+<td>2</td>
+<td>testcases.ProductTest@4e50c791</td></tr>
+<tr>
+<td title='testcases.HomePageTest.verifyCategoryImageDispplayed()'><b>verifyCategoryImageDispplayed</b><br>Test class: testcases.HomePageTest</td>
+<td></td>
+<td>8</td>
+<td>testcases.HomePageTest@13b6aecc</td></tr>
+<tr>
+<td title='testcases.CheckOutTest.verifySuccessfulOrderPlacement()'><b>verifySuccessfulOrderPlacement</b><br>Test class: testcases.CheckOutTest</td>
+<td></td>
+<td>4</td>
+<td>testcases.CheckOutTest@10aa41f2</td></tr>
+<tr>
+<td title='testcases.CartPageTest.verifyProductRemoval()'><b>verifyProductRemoval</b><br>Test class: testcases.CartPageTest</td>
+<td></td>
+<td>20</td>
+<td>testcases.CartPageTest@e4487af</td></tr>
+<tr>
+<td title='testcases.CheckOutTest.verifyCardHolderName()'><b>verifyCardHolderName</b><br>Test class: testcases.CheckOutTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CheckOutTest@10aa41f2</td></tr>
+<tr>
+<td title='testcases.CheckOutTest.verifyInvalidAddress()'><b>verifyInvalidAddress</b><br>Test class: testcases.CheckOutTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CheckOutTest@10aa41f2</td></tr>
+<tr>
+<td title='testcases.ProductDetailsTest.verifyDescriptionDisplayed()'><b>verifyDescriptionDisplayed</b><br>Test class: testcases.ProductDetailsTest</td>
+<td></td>
+<td>3</td>
+<td>testcases.ProductDetailsTest@7530ad9c</td></tr>
+<tr>
+<td title='testcases.CheckOutTest.verifyPhoneNumberfield()'><b>verifyPhoneNumberfield</b><br>Test class: testcases.CheckOutTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CheckOutTest@10aa41f2</td></tr>
+<tr>
+<td title='testcases.HeaderTest.verifyShopButtonNavigation()'><b>verifyShopButtonNavigation</b><br>Test class: testcases.HeaderTest</td>
+<td></td>
+<td>2</td>
+<td>testcases.HeaderTest@3af9c5b7</td></tr>
+<tr>
+<td title='testcases.ProductDetailsTest.verifyViewCartButton()'><b>verifyViewCartButton</b><br>Test class: testcases.ProductDetailsTest</td>
+<td></td>
+<td>4</td>
+<td>testcases.ProductDetailsTest@7530ad9c</td></tr>
+<tr>
+<td title='testcases.CartPageTest.verifyCheckoutButton()'><b>verifyCheckoutButton</b><br>Test class: testcases.CartPageTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CartPageTest@e4487af</td></tr>
+<tr>
+<td title='testcases.HomePageTest.verifyNavigationMenuDisplay()'><b>verifyNavigationMenuDisplay</b><br>Test class: testcases.HomePageTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.HomePageTest@13b6aecc</td></tr>
+<tr>
+<td title='testcases.CheckOutTest.verifyDiffBillingAddress()'><b>verifyDiffBillingAddress</b><br>Test class: testcases.CheckOutTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CheckOutTest@10aa41f2</td></tr>
+<tr>
+<td title='testcases.HomePageTest.verifyLadiesOuterwearShopNowButton()'><b>verifyLadiesOuterwearShopNowButton</b><br>Test class: testcases.HomePageTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.HomePageTest@13b6aecc</td></tr>
+<tr>
+<td title='testcases.CartPageTest.verifypriceDisplayed()'><b>verifypriceDisplayed</b><br>Test class: testcases.CartPageTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CartPageTest@e4487af</td></tr>
+<tr>
+<td title='testcases.ProductDetailsTest.verifyProductImage()'><b>verifyProductImage</b><br>Test class: testcases.ProductDetailsTest</td>
+<td></td>
+<td>2</td>
+<td>testcases.ProductDetailsTest@7530ad9c</td></tr>
+<tr>
+<td title='testcases.ProductDetailsTest.verifyAddToCart()'><b>verifyAddToCart</b><br>Test class: testcases.ProductDetailsTest</td>
+<td></td>
+<td>3</td>
+<td>testcases.ProductDetailsTest@7530ad9c</td></tr>
+<tr>
+<td title='testcases.HomePageTest.openHomePage()'><b>openHomePage</b><br>Test class: testcases.HomePageTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.HomePageTest@13b6aecc</td></tr>
+<tr>
+<td title='testcases.CheckOutTest.verifyCountryDropdown()'><b>verifyCountryDropdown</b><br>Test class: testcases.CheckOutTest</td>
+<td></td>
+<td>1</td>
+<td>testcases.CheckOutTest@10aa41f2</td></tr>
+<tr>
+<td title='testcases.HomePageTest.verifyMensTshirtsShopNowButton()'><b>verifyMensTshirtsShopNowButton</b><br>Test class: testcases.HomePageTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.HomePageTest@13b6aecc</td></tr>
+<tr>
+<td title='testcases.ProductTest.getCategoryHeading()'><b>getCategoryHeading</b><br>Test class: testcases.ProductTest<br>Parameters: Men's Outerwear</td>
+<td></td>
+<td>2</td>
+<td>testcases.ProductTest@4e50c791</td></tr>
+<tr>
+<td title='testcases.ProductTest.getItemCount()'><b>getItemCount</b><br>Test class: testcases.ProductTest<br>Parameters: Men's T-Shirts</td>
+<td></td>
+<td>2</td>
+<td>testcases.ProductTest@4e50c791</td></tr>
+<tr>
+<td title='testcases.HeaderTest.verifyCartNavigation()'><b>verifyCartNavigation</b><br>Test class: testcases.HeaderTest</td>
+<td></td>
+<td>3</td>
+<td>testcases.HeaderTest@3af9c5b7</td></tr>
+<tr>
+<td title='testcases.CartPageTest.verifyquantityDropDown()'><b>verifyquantityDropDown</b><br>Test class: testcases.CartPageTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CartPageTest@e4487af</td></tr>
+<tr>
+<td title='testcases.CheckOutTest.verifyEmailfield()'><b>verifyEmailfield</b><br>Test class: testcases.CheckOutTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CheckOutTest@10aa41f2</td></tr>
+<tr>
+<td title='testcases.CheckOutTest.verifyExpiryMonthdropDown()'><b>verifyExpiryMonthdropDown</b><br>Test class: testcases.CheckOutTest</td>
+<td></td>
+<td>4</td>
+<td>testcases.CheckOutTest@10aa41f2</td></tr>
+<tr>
+<td title='testcases.HomePageTest.verifyladiesTshirtNavigation()'><b>verifyladiesTshirtNavigation</b><br>Test class: testcases.HomePageTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.HomePageTest@13b6aecc</td></tr>
+<tr>
+<td title='testcases.ProductTest.getCategoryHeading()'><b>getCategoryHeading</b><br>Test class: testcases.ProductTest<br>Parameters: Men's T-Shirts</td>
+<td></td>
+<td>2</td>
+<td>testcases.ProductTest@4e50c791</td></tr>
+<tr>
+<td title='testcases.CheckOutTest.verifyStateNameField()'><b>verifyStateNameField</b><br>Test class: testcases.CheckOutTest</td>
+<td></td>
+<td>0</td>
+<td>testcases.CheckOutTest@10aa41f2</td></tr>
+</table><p>
+</body>
+</html>

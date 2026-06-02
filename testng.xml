@@ -1,0 +1,21 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Polymer Shop Automation Suite">
+
+    <test name="Functional Testing">
+
+        <classes>
+
+            <class name="testcases.HomePageTest"/>
+            <class name="testcases.ProductTest"/>
+            <class name="testcases.ProductDetailsTest"/>
+            <class name="testcases.CartPageTest"/>
+            <class name="testcases.CheckOutTest"/>
+            <class name="testcases.HeaderTest"/>
+            <class name="testcases.EndToEndTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>
